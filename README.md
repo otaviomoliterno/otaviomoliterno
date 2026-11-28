@@ -77,7 +77,7 @@ Processos e andamentos, agenda e prazos, comunicações do DJEN, documentos e fi
 
 Despesas, receitas e contas bancárias em um único lugar, com categorias, importação de extratos e relatórios.
 
-🟢 No ar, com 30 dias grátis
+🟡 Projeto pessoal, sem comercialização no momento
 
 <a href="https://maviko.com.br">maviko.com.br →</a>
 
