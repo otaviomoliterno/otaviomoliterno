@@ -1,159 +1,109 @@
-# Olá, eu sou Otavio Moliterno 👋
-
 <div align="center">
 
-Desenvolvedor Full Stack focado na criação de aplicações web,
-sistemas SaaS e soluções empresariais.
+# Olá, eu sou o Otávio Moliterno 👋
 
-Construindo produtos digitais com foco em:
+**Desenvolvedor Full Stack · Criador de produtos SaaS**
 
-**Arquitetura • Segurança • Escalabilidade • Experiência do usuário**
+Transformo rotinas de negócios reais em sistemas web simples de usar:<br>
+oficinas mecânicas, escritórios de advocacia, finanças e organizações sociais.
+
+[![Guelis](https://img.shields.io/badge/Guelis-guelis.com.br-8b5cf6?style=for-the-badge)](https://guelis.com.br)
+[![Jus Maviko](https://img.shields.io/badge/Jus_Maviko-jus.maviko.com.br-1f6feb?style=for-the-badge)](https://jus.maviko.com.br)
+[![Família Pipa](https://img.shields.io/badge/Família_Pipa-familiapipa.com.br-26a641?style=for-the-badge)](https://www.familiapipa.com.br)
 
 </div>
 
 ---
 
-## Sobre mim
+## 🧭 Sobre mim
 
-Sou desenvolvedor de sistemas com foco em aplicações web modernas e desenvolvimento de produtos SaaS.
+Construo sistemas completos, da modelagem do banco à tela que o cliente usa no dia a dia. Gosto de entender o problema de perto antes de escrever código: já fui mecânico de motos, e isso virou o Guelis.
 
-Minha atuação envolve criação de sistemas completos, desde a concepção da arquitetura até a implementação das funcionalidades, buscando sempre soluções organizadas, seguras e sustentáveis.
-
-Atualmente trabalho principalmente com:
-
-- Desenvolvimento backend utilizando PHP e Laravel
-- Bancos de dados relacionais
-- Sistemas SaaS multiusuário
-- Integração de APIs
-- Automação de processos
-- Desenvolvimento assistido por Inteligência Artificial
+- 🛠️ **Backend:** PHP e Laravel, APIs REST, MySQL/MariaDB
+- 🏢 **Produtos:** SaaS multiusuário, controle de acesso, financeiro e relatórios
+- ⚙️ **Automação:** integrações entre sistemas, robôs de rotina e importação de dados
+- 🤖 **IA no fluxo de trabalho:** uso Claude e outras ferramentas para acelerar análise, refatoração e documentação, sempre com revisão técnica
 
 ---
 
-# Tecnologias e ferramentas
+## 🚀 Projetos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔧 Guelis
+SaaS de gestão para **oficinas de carros e motos**: ordens de serviço, clientes e veículos, estoque de peças e financeiro em um só lugar.
+
+`PHP` `Laravel` `MySQL` `JavaScript`
+
+🔗 [guelis.com.br](https://guelis.com.br)
+
+</td>
+<td width="50%" valign="top">
+
+### ⚖️ Jus Maviko
+SaaS jurídico para **escritórios de advocacia**: processos e andamentos, agenda e prazos, comunicações do DJEN, documentos e financeiro do escritório.
+
+`PHP` `Laravel` `MySQL` `APIs`
+
+🔗 [jus.maviko.com.br](https://jus.maviko.com.br)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💰 Maviko Finance
+Gestão **financeira pessoal e familiar**: receitas e despesas, contas e categorias, importação de extratos, dashboard e relatórios.
+
+`PHP` `Laravel` `MySQL` `Bootstrap`
+
+🔗 [maviko.com.br](https://maviko.com.br)
+
+</td>
+<td width="50%" valign="top">
+
+### 🪁 Família Pipa
+Portal de uma **ONG**: site público e painel da equipe para organizar campanhas, voluntários e doações.
+
+`PHP` `MySQL` `JavaScript`
+
+🔗 [familiapipa.com.br](https://www.familiapipa.com.br)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🧰 Tecnologias
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,mariadb,js,html,css,bootstrap,docker,linux,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,mariadb,js,html,css,bootstrap,docker,linux,git,github,vscode" alt="PHP, Laravel, MySQL, MariaDB, JavaScript, HTML, CSS, Bootstrap, Docker, Linux, Git, GitHub, VS Code" />
 
 </div>
 
 ---
 
-# Projetos em destaque
-
-## 🚀 Maviko Finance
-
-Sistema SaaS de gerenciamento financeiro pessoal.
-
-Uma plataforma desenvolvida para auxiliar usuários no controle, organização e análise da vida financeira através de informações estratégicas.
-
-### Principais recursos:
-
-- Controle de receitas e despesas
-- Dashboard financeiro
-- Indicadores financeiros
-- Organização de movimentações
-- Importação de dados financeiros
-- Relatórios analíticos
-
-### Tecnologias:
-
-- Laravel
-- PHP
-- MySQL / MariaDB
-- JavaScript
-- Bootstrap
-
----
-
-## ⚖️ SaaS Jurídico
-
-Sistema SaaS voltado para gestão jurídica e organização de escritórios de advocacia.
-
-Uma solução criada para centralizar informações, melhorar processos internos e aumentar produtividade através da digitalização das rotinas jurídicas.
-
-### Principais recursos:
-
-- Gestão de clientes
-- Controle de processos
-- Organização de documentos
-- Controle de atividades e prazos
-- Gestão financeira
-- Automação de rotinas administrativas
-
-### Tecnologias:
-
-- Laravel
-- PHP
-- MySQL / MariaDB
-- JavaScript
-- Bootstrap
-- APIs
-
----
-
-
-# Atualmente desenvolvendo
-
-🚀 Plataformas SaaS utilizando Laravel
-
-💰 Sistemas financeiros com análise de dados
-
-⚖️ Soluções digitais para gestão jurídica
-
-🤖 Aplicações utilizando Inteligência Artificial
-
-🏗️ Sistemas com arquitetura escalável
-
-🔒 Aplicações seguindo boas práticas de segurança
-
----
-
-# Filosofia de desenvolvimento
+## 📐 Como eu trabalho
 
 ```text
-Código limpo.
-Arquitetura organizada.
-Segurança desde o início.
-Automação sempre que possível.
+Entender o problema antes do código.
+Arquitetura organizada e código limpo.
+Segurança desde o primeiro commit.
+Automatizar o que é repetitivo.
 Soluções simples para problemas complexos.
 ```
 
 ---
 
-# Desenvolvimento assistido por IA
-
-Utilizo Inteligência Artificial como ferramenta de apoio ao desenvolvimento para:
-
-- Análise e melhoria de código
-- Refatoração
-- Documentação
-- Criação de soluções
-- Otimização de produtividade
-
-Mantendo sempre revisão técnica, entendimento da solução e qualidade do software desenvolvido.
-
----
-
-# Minhas contribuições
+## 🐍 Minhas contribuições
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/otaviomoliterno/otaviomoliterno/output/github-snake.svg" width="100%" />
-
-</div>
-
-
-</div>
-
----
-
-# Contato
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Perfil-black?style=for-the-badge&logo=github)](https://github.com/otaviomoliterno)
+<img src="https://raw.githubusercontent.com/otaviomoliterno/otaviomoliterno/output/github-snake.svg" alt="Cobrinha comendo o gráfico de contribuições do GitHub" width="100%" />
 
 </div>
 
@@ -161,6 +111,6 @@ Mantendo sempre revisão técnica, entendimento da solução e qualidade do soft
 
 <div align="center">
 
-Obrigado pela visita! 🚀
+Obrigado pela visita! Se quiser conversar sobre algum projeto, me chama por aqui. 🚀
 
 </div>
